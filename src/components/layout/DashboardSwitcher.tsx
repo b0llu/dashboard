@@ -1,4 +1,4 @@
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { Select, SelectContent, SelectItem, SelectTrigger } from "@/components/ui/select"
 import { useDashboard, type DashboardPersona } from "@/features/dashboard/DashboardContext"
 import { TrendingUp, Package, BarChart3, Settings } from "lucide-react"
 
